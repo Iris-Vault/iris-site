@@ -1,0 +1,18 @@
+blank_issues_enabled: false
+contact_links: []
+issue_template:
+  - name: Bug report
+    about: Create an issue to report a bug in the project.
+    title: "[BUG] "
+    labels: ["bug"]
+    template: bug_report.md
+  - name: Feature request
+    about: Propose a new feature or enhancement.
+    title: "[FEATURE] "
+    labels: ["enhancement"]
+    template: feature_request.md
+  - name: Question
+    about: General questions or support requests.
+    title: "[QUESTION] "
+    labels: ["question"]
+    template: question.md
