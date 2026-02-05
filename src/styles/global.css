@@ -1,0 +1,8 @@
+@import "tailwindcss";
+.font-encode {
+	font-family: 'Encode Sans Expanded', Arial, Helvetica, sans-serif;
+}
+body {
+	@apply font-encode;
+	/* ...existing code... */
+}
